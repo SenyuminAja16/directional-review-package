@@ -1,0 +1,442 @@
+[
+ {
+  "scope": "win:orbit_diagnostic",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "The orbit diagnostic does not show what it is meant to show. In 58 of 67 frames (f1-f173 and f213-f265) the camera sees only set walls, ceiling and floor, with no character in frame (I looked at f1, f17, f33, f65, f97, f129, f161, f225, f241, f253, f265; the rest were checked with a pixel-colour scan only). Sam and Omar are visible only in f177-f209, a narrow arc near the front/production side, and at 270x480 they are about 30 px heads. f177-f193: shelving and a vase occlude both characters. In f177-f209 both characters show front or 3/4 drawings that match the near-front view; I saw no paper-thin card, no mirrored anatomy and no detached prop (no props are held). Sam's extended arm points at empty space toward Omar. At f201-f209 Omar's seated near leg looks blotchy and segmented, which is too small to confirm. Which side and rear angles break the 2.5D illusion is NOT_TESTED because no frame shows the characters from the side or rear.",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/ad016f2fc62e_f_0001.png",
+    "sha256": "ad016f2fc62e8b4b0399aa037188f7a9cd75bacb91aa4bc48d429c48fcde5baa",
+    "bytes": 97019,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0001.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/2b9ad954653f_f_0017.png",
+    "sha256": "2b9ad954653fae79179a5084d74fe0acbf38601501a06955e796767c2671e261",
+    "bytes": 99421,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0017.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/f6519916a141_f_0033.png",
+    "sha256": "f6519916a141eff2bcbce120fb3ca7a8485f723cc15b1c2f324c16e1f301488e",
+    "bytes": 101237,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0033.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/92c49e43e86b_f_0065.png",
+    "sha256": "92c49e43e86b41d4d912d5896e1466ceece4eae8e023059829b176d209277fcc",
+    "bytes": 98910,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0065.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/f17a98c04e0f_f_0097.png",
+    "sha256": "f17a98c04e0f98e374ede93a804b0f9ffa47ea6d89239fe8f93f1cfd076aaad7",
+    "bytes": 105325,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0097.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/5160ddd18c46_f_0129.png",
+    "sha256": "5160ddd18c46843d1952e242ce2c7ff21c028c0e1034a7c59ad19a327cca2f76",
+    "bytes": 105653,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0129.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/8719a00bb561_f_0161.png",
+    "sha256": "8719a00bb5613ae2efc77c03b05dcfbdb5f640e17b3d0df6649ebedc5757a5dc",
+    "bytes": 104779,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0161.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/8210c05f6d45_f_0177.png",
+    "sha256": "8210c05f6d457bd263fb1fb1417a396ee2ac944db39a7d675bddfb7b74888241",
+    "bytes": 136557,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0177.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/abff83f692de_f_0181.png",
+    "sha256": "abff83f692de335f2d54aa35d1a65c60889a165ce0afacdcc1411f90140319d5",
+    "bytes": 134172,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0181.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/1b1d5ad093f3_f_0185.png",
+    "sha256": "1b1d5ad093f3effe52349d6fc5d7cdcf963eb3f03bd1cfbead3ebb3c7d25ade9",
+    "bytes": 130664,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0185.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/015fef4f73dd_f_0189.png",
+    "sha256": "015fef4f73dd62e673eedc233e46e21489a7900d26739f1d3a42377dc7174d51",
+    "bytes": 130495,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0189.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/b4e273d158c7_f_0193.png",
+    "sha256": "b4e273d158c7aa8b32f1d25642d35dd667b9e9a4d41a200975a37db996f213dd",
+    "bytes": 127545,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0193.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/e1b110164c40_f_0197.png",
+    "sha256": "e1b110164c40ea58d27c6e00e612c002433a846cceee8c1fdeebf015b6bf1051",
+    "bytes": 125299,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0197.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/c6991a17e4d7_f_0201.png",
+    "sha256": "c6991a17e4d712ad61244983021790de1af7b89b758815f93dc70789ec480058",
+    "bytes": 123641,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0201.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/1d5bda13967b_f_0205.png",
+    "sha256": "1d5bda13967bfab3dfc8cbe503a4f11c626b27e1f5da10d11a9e345121864bfb",
+    "bytes": 122999,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0205.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/b750252c2749_f_0209.png",
+    "sha256": "b750252c274911a98cbb713c0d5a3910603b733de351b6e5961ba75489771975",
+    "bytes": 121541,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0209.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/44fb6758a580_f_0225.png",
+    "sha256": "44fb6758a580d90cecde4ec4baaa709c637e1a8ab1e12ff6e643fa9dd917520e",
+    "bytes": 103438,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0225.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/d80216775c95_f_0241.png",
+    "sha256": "d80216775c95ddcdd5aa89fa3ce4d1a3340c6b835215b9511962096d86c337be",
+    "bytes": 92312,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0241.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/51786f4a5d96_f_0253.png",
+    "sha256": "51786f4a5d96e33a05d5bff46be5d527ae3fd92b356fd35b2f83eba18970f45f",
+    "bytes": 97542,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0253.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/8c32a5419471_f_0265.png",
+    "sha256": "8c32a5419471a18f4178724ce40fa16bb2fba17b33d3632451ad012cb28394bd",
+    "bytes": 95164,
+    "source": "projects/motion_check/output/multiangle/solid_orbit/f_0265.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   }
+  ],
+  "frames": [
+   1,
+   17,
+   33,
+   65,
+   97,
+   129,
+   161,
+   177,
+   181,
+   185,
+   189,
+   193,
+   197,
+   201,
+   205,
+   209,
+   225,
+   241,
+   253,
+   265
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "Orbit camera is blocked by set walls for about 87 % of the orbit, so side/rear views are NOT_TESTED. Frames are 270x480 and characters are tiny, so face and limb detail cannot be judged. Every 4th frame only and the animation also advances, so pops between adjacent frames cannot be separated from pose changes. Not the production camera. Re-run with walls hidden or the camera radius inside the room, at higher resolution.",
+  "build_id": "P4-8ac1299301",
+  "at": "2026-11-29T21:55:08",
+  "review_id": "R-4485ed773e"
+ },
+ {
+  "scope": "win:orbit_diagnostic_v2",
+  "status": "WARN",
+  "severity": "MAJOR",
+  "note": "Diagnostic orbit, not the production camera. Rear arc reads well: Omar back of head plus a plain green back (f33-f97) and Sam back hair plus hood (f81-f129) are proper back drawings, not mirrored fronts. No paper-thin card at any angle: bodies keep their width at side angles (f9, f17, f137, f145, f225, f233). Side arc breaks the illusion: heads switch to profile drawings but torsos stay front-facing cards. Omar f9/f17 (profile facing left) and f137/f145 (profile facing right) show the shirt front with collar and placket. Sam f137 is in profile facing right with hoodie strings and pocket facing camera, so he reads as a front body with the head turned 90 deg. Same at f217-f233 (Omar in profile facing left on a front shirt, leaning torso at f217). Front and 3/4 arcs (f1, f145-f209, f249) show matching drawings. Occlusion hiding is incomplete: microwave box f25, fridge f41, box f73, glass-partition bars f81-f97, laptop f177, poles f225-f233, bookshelf f241-f265. At f249 a vertical plank cuts across Omar's face, a row of books floats in front of his hips and a potted plant floats above Sam's head (set-piece remnants, not character props). Omar's back of head at f65 has a dark horizontal band across the hair; I cannot tell whether it is a drawing or a shadow.",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/ebe7dcc0e21d_orbit_contact_sheet.png",
+    "sha256": "ebe7dcc0e21dce341f1e75a16f1e110a4ab99843d85fe79369dfc3dd3c0d1e1d",
+    "bytes": 423230,
+    "source": "output/multiangle/orbit_contact_sheet.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/44902885b5e8_f_0001.png",
+    "sha256": "44902885b5e89101f60b15eecd5d65c396286902c6ce158366a570e1a09cf40e",
+    "bytes": 398807,
+    "source": "output/multiangle/solid_orbit/f_0001.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/d24179d25ace_f_0009.png",
+    "sha256": "d24179d25aced533b3578dcacd81be6d6712999dee58c80dc8b947d20d8a4399",
+    "bytes": 403500,
+    "source": "output/multiangle/solid_orbit/f_0009.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/be8274a9213e_f_0017.png",
+    "sha256": "be8274a9213e1a171c3c89e4190f5f9feeb6d070660a36b1b2d82a6f44078d5d",
+    "bytes": 405849,
+    "source": "output/multiangle/solid_orbit/f_0017.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/d65ff2d3ede9_f_0025.png",
+    "sha256": "d65ff2d3ede9fa51ea5602a0f80ee0bce0652d54ccb2242b4612e998e1a3132e",
+    "bytes": 403362,
+    "source": "output/multiangle/solid_orbit/f_0025.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/fa8faa4c8509_f_0033.png",
+    "sha256": "fa8faa4c8509dcd9d0b138c62aa613ce66bf8233061a2966add5c2cc78ded117",
+    "bytes": 394606,
+    "source": "output/multiangle/solid_orbit/f_0033.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/8673dd9aff9c_f_0041.png",
+    "sha256": "8673dd9aff9c0951624198562d95add41f7544375c37a22f27795d6510f1e43a",
+    "bytes": 390729,
+    "source": "output/multiangle/solid_orbit/f_0041.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/c9f6e61662de_f_0065.png",
+    "sha256": "c9f6e61662deacd1608346d3edfec1b65647ab2ea9acfca5ded6ce8a5164532b",
+    "bytes": 370147,
+    "source": "output/multiangle/solid_orbit/f_0065.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/45b2b727e2ce_f_0073.png",
+    "sha256": "45b2b727e2ce269fe9a678c3227e62655466a94d6548c253989eca1e71027a4a",
+    "bytes": 386084,
+    "source": "output/multiangle/solid_orbit/f_0073.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/fff4923157ae_f_0081.png",
+    "sha256": "fff4923157aef023353eec5d03007ebbf1c3381062d7d8b4f35ca8ee9e4506b7",
+    "bytes": 394801,
+    "source": "output/multiangle/solid_orbit/f_0081.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/dc07a17c6aee_f_0097.png",
+    "sha256": "dc07a17c6aee01db7621ae8ea719abaa2a65fa2aa42b746fb05086a52081286a",
+    "bytes": 423923,
+    "source": "output/multiangle/solid_orbit/f_0097.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/f11f405356e8_f_0113.png",
+    "sha256": "f11f405356e8211cbb4e5283da9953ab99acf74afa311fae66b16d1930709b64",
+    "bytes": 450305,
+    "source": "output/multiangle/solid_orbit/f_0113.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/527d50f8fb30_f_0121.png",
+    "sha256": "527d50f8fb3060a4c07e04ec504bb3d638d93843200f0562ec68a4e797933ff9",
+    "bytes": 431040,
+    "source": "output/multiangle/solid_orbit/f_0121.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/0aee2b17a5e9_f_0129.png",
+    "sha256": "0aee2b17a5e9f74398af4e179924ba12ccefc58a9fdbd0c3490d01b736f71d77",
+    "bytes": 416854,
+    "source": "output/multiangle/solid_orbit/f_0129.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/97c9ce97bfa7_f_0137.png",
+    "sha256": "97c9ce97bfa75411b1f30b13308e4b8e2dd536e6564a33bcc31af1ac0edf23ea",
+    "bytes": 417846,
+    "source": "output/multiangle/solid_orbit/f_0137.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/b6194369f2f2_f_0145.png",
+    "sha256": "b6194369f2f298b4f6ad96ece678f7c98c50bdf23093c76a7926758c4734fe8a",
+    "bytes": 432965,
+    "source": "output/multiangle/solid_orbit/f_0145.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/2c115fdaf6f5_f_0153.png",
+    "sha256": "2c115fdaf6f58d983430f730754f7a7209c4f9035624f7d4ffed0f6cb0f9a550",
+    "bytes": 453300,
+    "source": "output/multiangle/solid_orbit/f_0153.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/8af350d3d276_f_0193.png",
+    "sha256": "8af350d3d27633384f83493b1cc3fd1e602fa15d3d1e586b9718aa55dfbed313",
+    "bytes": 480539,
+    "source": "output/multiangle/solid_orbit/f_0193.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/99df5b106d52_f_0209.png",
+    "sha256": "99df5b106d525fa87ac0119cb90862b6cb2089869596ba27aa7d7ca90afa4ad8",
+    "bytes": 460731,
+    "source": "output/multiangle/solid_orbit/f_0209.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/4acd7ffc1ffd_f_0217.png",
+    "sha256": "4acd7ffc1ffd25624b9a04c7b5366d6b6e5ec3d91e64916ef3d89242194e6ea4",
+    "bytes": 442058,
+    "source": "output/multiangle/solid_orbit/f_0217.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/61a727a66782_f_0225.png",
+    "sha256": "61a727a667829d53b791863fb4ffd07c6aee5f7d1e1363b445b60715c9999ca7",
+    "bytes": 426498,
+    "source": "output/multiangle/solid_orbit/f_0225.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/44c622ce2773_f_0233.png",
+    "sha256": "44c622ce27731d291d3900102c53ecdc515ac34ced4ad3f92188b4ceb59d6c9b",
+    "bytes": 411249,
+    "source": "output/multiangle/solid_orbit/f_0233.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/e39e25b28657_f_0249.png",
+    "sha256": "e39e25b2865773d2891ad59a5ffd006d586cebce5d2da3527a3bc4bb41b44bbb",
+    "bytes": 398061,
+    "source": "output/multiangle/solid_orbit/f_0249.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/10c98352251a_f_0257.png",
+    "sha256": "10c98352251a92dd41b7d8ca6f12e47942a9fa95edebec48ccec3ac80c3eecc9",
+    "bytes": 393894,
+    "source": "output/multiangle/solid_orbit/f_0257.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8ac1299301/review_input/aa2ddd1f1cfa_f_0265.png",
+    "sha256": "aa2ddd1f1cfa32cca1e347c27061ccb7901de1fb71b7f5df5b338e8f4a209fa4",
+    "bytes": 389883,
+    "source": "output/multiangle/solid_orbit/f_0265.png",
+    "kind": "review_input",
+    "build_id": "P4-8ac1299301"
+   }
+  ],
+  "frames": [
+   1,
+   9,
+   17,
+   25,
+   33,
+   41,
+   65,
+   73,
+   81,
+   97,
+   113,
+   121,
+   129,
+   137,
+   145,
+   153,
+   193,
+   209,
+   217,
+   225,
+   233,
+   249,
+   257,
+   265
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "Every 8th frame, while the animation also advances, so pops between neighbouring angles and pose changes cannot be separated (NOT_TESTED). 540x960 with characters about 60-90 px tall, so pocket side (mirroring), eye detail and limb continuity cannot be judged reliably. Motion and lip-sync NOT_TESTED. Character-crop judgement only.",
+  "build_id": "P4-8ac1299301",
+  "at": "2026-11-29T22:05:26",
+  "review_id": "R-b0c7cf83bb"
+ }
+]

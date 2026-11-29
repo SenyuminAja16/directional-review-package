@@ -1,0 +1,107 @@
+[
+ {
+  "scope": "win:turns",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "AFTER clearly better than BEFORE: BEFORE shows paper-thin sliver heads/torsos at f146-147 (Omar seated) and f232-233 (Omar post-rise); AFTER has none, no ghosting cross-fade, head and torso keep width through all three windows. Sam f74-83: gradual 3/4->front, hair silhouette and eye spacing change in small steps, no pop. Omar post-rise f229-238: clean 3/4->front progression, beard spreads gradually (f236-238), feet stay on the shadow spot. Defects: (1) Omar seated f145->f146 the shirt pocket jumps from viewer-right to viewer-left while the face is still front (mirrored L drawing) = visible single-frame pop; (2) f146->f147 expression switches eyes-open to closed-eye smile in the same frame the head starts to turn, and f147->f148 the beard changes from a full ring to a single right-side wedge with a new hairline = largest step in the window; (3) seated feet slide to the viewer's left f147-f150 (not planted); (4) small white fleck at the shoulder root of the near arm f148-152 and f229-238; far arm mostly hidden behind torso f231-238, only the hand shows; f229 legs have an S-wobble.",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/aa41b247447a_before_after_turns.png",
+    "sha256": "aa41b247447a241b0c9e5f36a3872eca67e02c0b3e02ab2f0b20696051fc9f14",
+    "bytes": 2256539,
+    "source": "output/turn_fix/before_after_turns.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/ef27616aff17_f_0145.png",
+    "sha256": "ef27616aff17b26279a2eb24fd71d98117c0b298c181bd9550c2414882f4e05a",
+    "bytes": 464614,
+    "source": "output/turn_fix/after_solid/f_0145.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/01a217a31f0b_f_0146.png",
+    "sha256": "01a217a31f0ba0ae2a99b72192cb9265bedb1752a3b8368dff70428aba05ef5b",
+    "bytes": 464283,
+    "source": "output/turn_fix/after_solid/f_0146.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/0be242da8048_f_0147.png",
+    "sha256": "0be242da8048a0ec076598748cf1a471cbe96a4bc6cbc4f5a617ae3f02dc9df0",
+    "bytes": 463824,
+    "source": "output/turn_fix/after_solid/f_0147.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/be31c82d5c92_f_0148.png",
+    "sha256": "be31c82d5c928cc67073ccaefcd4b154c07bea6f3b305735a97c948839636b8c",
+    "bytes": 464539,
+    "source": "output/turn_fix/after_solid/f_0148.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   },
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/44f658b7d57d_f_0231.png",
+    "sha256": "44f658b7d57ddaebbecdd062b2394762e9fcda32c40d3806ddf2563d6cf50e6b",
+    "bytes": 461835,
+    "source": "output/turn_fix/after_solid/f_0231.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   }
+  ],
+  "frames": [
+   74,
+   78,
+   83,
+   145,
+   146,
+   147,
+   148,
+   150,
+   229,
+   232,
+   236,
+   238
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "Stills only (Workbench solid, 50 %): motion smoothness, timing of the turn and foot slide speed NOT_TESTED; lip-sync NOT_TESTED; clips (mp4) not reviewed; Eevee lighting not judged for these windows.",
+  "build_id": "P4-8294bb4fa9",
+  "at": "2026-11-29T21:43:44",
+  "review_id": "R-21cb719711"
+ },
+ {
+  "scope": "win:directional_sprites",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "Sam: identity, curly hair mass, eye style and hoodie consistent from 3/4 L through front to 3/4 R; eyes and hair shift in even steps. Omar: hair, beard and eyes consistent 3/4 L..3/4 R, but the chest pocket sits viewer-right on front and all R drawings and viewer-left on all mirrored L drawings, so it flips whenever a turn crosses front/L (seen in the turn at f145->f146). Side R drawings are a larger stylistic jump than the in-betweens: Omar side R beard becomes a blob around the mouth with the ear ring mid-head; Sam side R hair mass grows far behind the head. Torso width does not change with angle (flat card body), legs identical rest pose in every drawing (stated by design).",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/motion_check/studio/evidence/P4-8294bb4fa9/review_input/d6cb3e69f230_directional_sprite_sheet.png",
+    "sha256": "d6cb3e69f230b81c9ec96d2cae4c4819f3d5402b039dda71eb364c66a3333e6c",
+    "bytes": 407190,
+    "source": "output/turn_fix/directional_sprite_sheet.png",
+    "kind": "review_input",
+    "build_id": "P4-8294bb4fa9"
+   }
+  ],
+  "frames": [
+   0
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "Static drawing sheet without frame numbers (frames=0 placeholder); arms are not on the sheet; rear views not present so cannot be judged.",
+  "build_id": "P4-8294bb4fa9",
+  "at": "2026-11-29T21:43:51",
+  "review_id": "R-81ba211503"
+ }
+]

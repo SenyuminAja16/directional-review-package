@@ -1,0 +1,53 @@
+{
+ "tool_id": "qc.flicker",
+ "status": "OK",
+ "qc_status": "NOT_TESTED",
+ "project_id": "visual_story_cafe",
+ "shot_ids": [],
+ "build_id": "P4-45651d5342",
+ "summary": "",
+ "metrics": {
+  "local": {
+   "share_sparkling_pct": 0.0,
+   "worst_tile_pct": 4.21,
+   "mean_level": 0.208
+  }
+ },
+ "findings": [
+  {
+   "check": "temporal_local",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "local shimmer f225-227: PASS -- 0.0 % of tiles sparkle (warn > 7.0), worst tile 4.21 % at px [512, 320, 576, 384]; characters excluded with preflight screen boxes (2 character(s)); neighbours reprojected through the scene depth (camera motion / parallax cancelled, occlusions masked)",
+   "shot_ids": [
+    "shot_004"
+   ],
+   "frames": [
+    225,
+    227
+   ],
+   "artifacts": [],
+   "kind": "heuristic",
+   "data": {}
+  },
+  {
+   "check": "flicker",
+   "status": "NOT_TESTED",
+   "severity": "INFO",
+   "message": "global flicker: no rendered frames or video yet",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "heuristic",
+   "data": {}
+  }
+ ],
+ "artifacts": [
+  "projects/visual_story_cafe/build/studio_flicker_local.json"
+ ],
+ "warnings": [],
+ "errors": [],
+ "suggested_repairs": [],
+ "resource_usage": {},
+ "data": {}
+}

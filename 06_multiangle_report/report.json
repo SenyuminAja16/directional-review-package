@@ -1,0 +1,2423 @@
+{
+ "project": "motion_check",
+ "cameras": {
+  "az000": {
+   "keys": 133
+  },
+  "az045": {
+   "keys": 133
+  },
+  "az090": {
+   "keys": 133
+  },
+  "az135": {
+   "keys": 133
+  },
+  "az180": {
+   "keys": 133
+  },
+  "az225": {
+   "keys": 133
+  },
+  "az270": {
+   "keys": 133
+  },
+  "az315": {
+   "keys": 133
+  },
+  "high40_az270": {
+   "keys": 133
+  },
+  "low_az270": {
+   "keys": 133
+  },
+  "orbit": {
+   "keys": 133
+  },
+  "dolly_az300": {
+   "keys": 133
+  },
+  "ots_sam": {
+   "keys": 133
+  }
+ },
+ "per_camera": {
+  "az000": {
+   "status": "FAIL",
+   "fail": [
+    "joint_speed",
+    "turn_pop"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "rise_phase",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_pop",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "turn_pop",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "body",
+     "action": "seated",
+     "frames": [
+      149,
+      149
+     ],
+     "value": 1.0
+    },
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "leg+1 middle joint",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 36.1
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      143,
+      143
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      148,
+      213
+     ],
+     "value": -151.4
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "seated",
+     "frames": [
+      149,
+      149
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand_up",
+     "frames": [
+      214,
+      231
+     ],
+     "value": -152.0
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      232,
+      234
+     ],
+     "value": -127.6
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      235,
+      237
+     ],
+     "value": -125.6
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "walk",
+     "frames": [
+      237,
+      237
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      259,
+      263
+     ],
+     "value": -151.1
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      261,
+      261
+     ],
+     "value": "s -> back"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "front -> front": 74,
+     "front -> y25": 1,
+     "front -> y50": 1,
+     "front_3q -> y50": 1,
+     "front_3q -> y75": 1,
+     "front_3q -> q": 187
+    },
+    "omar": {
+     "side -> q": 142,
+     "side -> s": 26,
+     "rear_3q -> s": 4,
+     "rear_3q -> back": 91,
+     "back -> back": 2
+    }
+   },
+   "elevation_deg": [
+    2.2,
+    3.2
+   ]
+  },
+  "az045": {
+   "status": "FAIL",
+   "fail": [
+    "joint_speed"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "foot_sliding_screen",
+    "joint_accel",
+    "proportions",
+    "rise_phase",
+    "scissor_walk",
+    "turn_edge_on",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "leg-1 middle joint",
+     "action": "stand",
+     "frames": [
+      77,
+      77
+     ],
+     "value": 31.9
+    },
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "leg+1 middle joint",
+     "action": "stand",
+     "frames": [
+      77,
+      77
+     ],
+     "value": 34.3
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      1,
+      147
+     ],
+     "value": -155.2
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      238,
+      258
+     ],
+     "value": -154.7
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      264,
+      265
+     ],
+     "value": 152.3
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      78,
+      78
+     ],
+     "value": "2 -> 1 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "front_3q -> y75": 73,
+     "front_3q -> q": 3,
+     "side -> q": 1,
+     "side -> s": 188
+    },
+    "omar": {
+     "rear_3q -> back": 170,
+     "back -> back": 95
+    }
+   },
+   "elevation_deg": [
+    2.3,
+    3.0
+   ]
+  },
+  "az090": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding",
+    "limb_pop"
+   ],
+   "warn": [
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_pop",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      264,
+      264
+     ],
+     "value": 0.047
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      264,
+      264
+     ],
+     "value": 0.0469
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      11,
+      11
+     ],
+     "value": 0.033
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      30,
+      30
+     ],
+     "value": 0.031
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      49,
+      49
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      148,
+      213
+     ],
+     "value": 149.5
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "seated",
+     "frames": [
+      153,
+      153
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand_up",
+     "frames": [
+      214,
+      231
+     ],
+     "value": 141.4
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "stand_up",
+     "frames": [
+      227,
+      227
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      232,
+      234
+     ],
+     "value": 141.7
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      235,
+      237
+     ],
+     "value": 153.5
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      259,
+      263
+     ],
+     "value": 154.8
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      264,
+      264
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      77,
+      265
+     ],
+     "value": -150.3
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      78,
+      78
+     ],
+     "value": "s -> back"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "side -> s": 76,
+     "rear_3q -> s": 1,
+     "rear_3q -> back": 188
+    },
+    "omar": {
+     "back -> back": 168,
+     "rear_3q -> back": 21,
+     "rear_3q -> s": 74,
+     "side -> s": 2
+    }
+   },
+   "elevation_deg": [
+    2.1,
+    3.0
+   ]
+  },
+  "az135": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_sliding_screen",
+    "joint_speed",
+    "proportions",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_foot_drift",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1216
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1216
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 0.0561
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 0.0551
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      1,
+      147
+     ],
+     "value": 149.9
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "seated",
+     "frames": [
+      147,
+      147
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      238,
+      258
+     ],
+     "value": 134.4
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "walk",
+     "frames": [
+      239,
+      239
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 112.7
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 0.056
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 0.039
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      264,
+      264
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      1,
+      76
+     ],
+     "value": -154.3
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "rear_3q -> back": 76,
+     "back -> back": 189
+    },
+    "omar": {
+     "rear_3q -> back": 166,
+     "rear_3q -> s": 3,
+     "side -> s": 94,
+     "front_3q -> q": 2
+    }
+   },
+   "elevation_deg": [
+    2.1,
+    3.0
+   ]
+  },
+  "az180": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_foot_drift",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1184
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1184
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.047
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.0468
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      148,
+      148
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      238,
+      238
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      260,
+      260
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      77,
+      265
+     ],
+     "value": 147.8
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.046
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.046
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "back -> back": 76,
+     "rear_3q -> back": 4,
+     "rear_3q -> s": 185
+    },
+    "omar": {
+     "side -> s": 169,
+     "front_3q -> q": 16,
+     "front_3q -> y75": 77,
+     "side -> q": 1,
+     "front_3q -> y50": 1,
+     "front -> y50": 1
+    }
+   },
+   "elevation_deg": [
+    2.1,
+    3.1
+   ]
+  },
+  "az225": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "sprite_pop",
+    "turn_edge_on",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.035
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0341
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": 0.0372
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      1,
+      75
+     ],
+     "value": 133.8
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      82,
+      82
+     ],
+     "value": "1 -> 2 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "rear_3q -> back": 75,
+     "side -> s": 6,
+     "front_3q -> q": 184
+    },
+    "omar": {
+     "side -> q": 23,
+     "front_3q -> q": 141,
+     "front_3q -> y75": 5,
+     "front -> y50": 3,
+     "front -> y25": 85,
+     "front -> front": 6,
+     "front_3q -> y50": 2
+    }
+   },
+   "elevation_deg": [
+    2.2,
+    2.9
+   ]
+  },
+  "az270": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding",
+    "limb_pop"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "turn_edge_on"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0722
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0716
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      11,
+      11
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      30,
+      30
+     ],
+     "value": 0.032
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      49,
+      49
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": "1 -> 2 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "side -> s": 75,
+     "front_3q -> q": 4,
+     "front_3q -> y75": 1,
+     "front_3q -> y50": 1,
+     "front -> y50": 184
+    },
+    "omar": {
+     "front_3q -> y50": 52,
+     "front -> y50": 95,
+     "front -> y25": 5,
+     "front -> front": 20,
+     "front_3q -> y25": 1,
+     "front_3q -> y75": 10,
+     "front_3q -> q": 81,
+     "side -> q": 1
+    }
+   },
+   "elevation_deg": [
+    2.3,
+    3.1
+   ]
+  },
+  "az315": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding",
+    "joint_speed"
+   ],
+   "warn": [
+    "arm_swing",
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "turn_edge_on",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1006
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1007
+    },
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "leg+1 middle joint",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 41.4
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      149,
+      149
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      237,
+      237
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      261,
+      261
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      265,
+      265
+     ],
+     "value": -122.3
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "front_3q -> q": 74,
+     "front_3q -> y75": 1,
+     "front -> y50": 185,
+     "front -> y25": 3,
+     "front -> front": 2
+    },
+    "omar": {
+     "front -> y50": 17,
+     "front_3q -> y50": 126,
+     "front_3q -> y75": 2,
+     "front_3q -> q": 25,
+     "side -> q": 2,
+     "side -> s": 92,
+     "rear_3q -> s": 1
+    }
+   },
+   "elevation_deg": [
+    2.2,
+    3.3
+   ]
+  },
+  "high40_az270": {
+   "status": "FAIL",
+   "fail": [
+    "limb_pop"
+   ],
+   "warn": [
+    "camera_elevation",
+    "face_feature_jump",
+    "foot_sliding",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "turn_edge_on"
+   ],
+   "findings": [
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      11,
+      11
+     ],
+     "value": 0.033
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      30,
+      30
+     ],
+     "value": 0.031
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      49,
+      49
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "omar",
+     "object": "card",
+     "action": "seated",
+     "frames": [
+      1,
+      213
+     ],
+     "value": 40.4
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "omar",
+     "object": "card",
+     "action": "stand_up",
+     "frames": [
+      214,
+      231
+     ],
+     "value": 40.9
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "omar",
+     "object": "card",
+     "action": "stand",
+     "frames": [
+      232,
+      234
+     ],
+     "value": 40.7
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "omar",
+     "object": "card",
+     "action": "walk",
+     "frames": [
+      235,
+      258
+     ],
+     "value": 41.0
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "omar",
+     "object": "card",
+     "action": "stand",
+     "frames": [
+      259,
+      265
+     ],
+     "value": 40.9
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "sam",
+     "object": "card",
+     "action": "walk",
+     "frames": [
+      1,
+      76
+     ],
+     "value": 39.4
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "camera_elevation",
+     "status": "WARN",
+     "character": "sam",
+     "object": "card",
+     "action": "stand",
+     "frames": [
+      77,
+      265
+     ],
+     "value": 39.1
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "side -> s": 75,
+     "front_3q -> q": 4,
+     "front_3q -> y75": 1,
+     "front_3q -> y50": 1,
+     "front -> y50": 184
+    },
+    "omar": {
+     "front_3q -> y50": 52,
+     "front -> y50": 95,
+     "front -> y25": 5,
+     "front -> front": 20,
+     "front_3q -> y25": 1,
+     "front_3q -> y75": 10,
+     "front_3q -> q": 81,
+     "side -> q": 1
+    }
+   },
+   "elevation_deg": [
+    38.4,
+    41.0
+   ]
+  },
+  "low_az270": {
+   "status": "FAIL",
+   "fail": [
+    "foot_mismatch",
+    "foot_sliding",
+    "limb_pop"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "turn_edge_on"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1347
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.1335
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      11,
+      11
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      30,
+      30
+     ],
+     "value": 0.032
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      49,
+      49
+     ],
+     "value": 0.034
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      78,
+      78
+     ],
+     "value": 0.0304
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      78,
+      78
+     ],
+     "value": 0.0304
+    },
+    {
+     "check": "foot_mismatch",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      79,
+      79
+     ],
+     "value": 0.062
+    },
+    {
+     "check": "foot_mismatch",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      79,
+      79
+     ],
+     "value": 0.061
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": "1 -> 2 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "side -> s": 75,
+     "front_3q -> q": 4,
+     "front_3q -> y75": 1,
+     "front_3q -> y50": 1,
+     "front -> y50": 184
+    },
+    "omar": {
+     "front_3q -> y50": 52,
+     "front -> y50": 95,
+     "front -> y25": 5,
+     "front -> front": 20,
+     "front_3q -> y25": 1,
+     "front_3q -> y75": 10,
+     "front_3q -> q": 81,
+     "side -> q": 1
+    }
+   },
+   "elevation_deg": [
+    -11.2,
+    -9.7
+   ]
+  },
+  "orbit": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding",
+    "joint_speed",
+    "limb_discontinuity",
+    "limb_pop",
+    "turn_pop"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "scissor_walk",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_foot_drift",
+    "turn_pop",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "turn_pop",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "body",
+     "action": "seated",
+     "frames": [
+      33,
+      33
+     ],
+     "value": 1.0
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "legs",
+     "action": "seated",
+     "frames": [
+      149,
+      149
+     ],
+     "value": 0.066
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.081
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0802
+    },
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "leg+1 middle joint",
+     "action": "stand",
+     "frames": [
+      259,
+      259
+     ],
+     "value": 38.5
+    },
+    {
+     "check": "joint_speed",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "leg+1 middle joint",
+     "action": "walk",
+     "frames": [
+      12,
+      12
+     ],
+     "value": 60.8
+    },
+    {
+     "check": "limb_pop",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "legs",
+     "action": "walk",
+     "frames": [
+      12,
+      12
+     ],
+     "value": 0.115
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      132,
+      132
+     ],
+     "value": 0.0444
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      132,
+      132
+     ],
+     "value": 0.0445
+    },
+    {
+     "check": "limb_discontinuity",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "arm-1",
+     "action": "stand",
+     "frames": [
+      221,
+      221
+     ],
+     "value": 0.166
+    },
+    {
+     "check": "limb_discontinuity",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "arm+1",
+     "action": "stand",
+     "frames": [
+      221,
+      221
+     ],
+     "value": 0.282
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      2,
+      2
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      26,
+      58
+     ],
+     "value": -156.6
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "seated",
+     "frames": [
+      33,
+      33
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      95,
+      129
+     ],
+     "value": 156.4
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "seated",
+     "frames": [
+      126,
+      126
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      146,
+      146
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      213,
+      213
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      238,
+      238
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      253,
+      253
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      260,
+      263
+     ],
+     "value": -148.2
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "omar",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      261,
+      261
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "walk",
+     "frames": [
+      62,
+      62
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": -119.9
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      77,
+      77
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      77,
+      79
+     ],
+     "value": -152.8
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      104,
+      134
+     ],
+     "value": 156.9
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      132,
+      132
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      132,
+      132
+     ],
+     "value": 0.045
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      132,
+      132
+     ],
+     "value": 0.045
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "sam",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      165,
+      165
+     ],
+     "value": "1 -> 2 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "front -> front": 19,
+     "front -> y25": 27,
+     "front -> y50": 12,
+     "front_3q -> y50": 13,
+     "front_3q -> y75": 27,
+     "front_3q -> q": 58,
+     "side -> q": 6,
+     "side -> s": 44,
+     "rear_3q -> s": 4,
+     "rear_3q -> back": 31,
+     "back -> back": 24
+    },
+    "omar": {
+     "side -> q": 13,
+     "side -> s": 72,
+     "rear_3q -> s": 12,
+     "rear_3q -> back": 60,
+     "back -> back": 38,
+     "front_3q -> q": 30,
+     "front_3q -> y75": 9,
+     "front_3q -> y50": 7,
+     "front -> y50": 4,
+     "front -> y25": 12,
+     "front -> front": 8
+    }
+   },
+   "elevation_deg": [
+    3.9,
+    5.5
+   ]
+  },
+  "dolly_az300": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_mismatch",
+    "foot_sliding",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "turn_edge_on"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0546
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0548
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      151,
+      151
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand_up",
+     "frames": [
+      229,
+      229
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      263,
+      263
+     ],
+     "value": "2 -> 1 eyes"
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "front_3q -> q": 76,
+     "front_3q -> y75": 1,
+     "front -> y50": 1,
+     "front -> y25": 1,
+     "front -> front": 186
+    },
+    "omar": {
+     "front -> front": 55,
+     "front -> y25": 89,
+     "front_3q -> y50": 1,
+     "front_3q -> y75": 21,
+     "front_3q -> q": 16,
+     "side -> q": 2,
+     "side -> s": 81
+    }
+   },
+   "elevation_deg": [
+    2.7,
+    4.5
+   ]
+  },
+  "ots_sam": {
+   "status": "FAIL",
+   "fail": [
+    "foot_sliding"
+   ],
+   "warn": [
+    "face_feature_jump",
+    "foot_sliding_screen",
+    "joint_accel",
+    "joint_speed",
+    "proportions",
+    "sprite_pop",
+    "turn_edge_on",
+    "turn_foot_drift",
+    "view_unsupported"
+   ],
+   "findings": [
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0313
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "omar",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      232,
+      232
+     ],
+     "value": 0.0312
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.0464
+    },
+    {
+     "check": "foot_sliding",
+     "status": "FAIL",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.0464
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "seated",
+     "frames": [
+      55,
+      143
+     ],
+     "value": 117.8
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "seated",
+     "frames": [
+      149,
+      149
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand_up",
+     "frames": [
+      230,
+      230
+     ],
+     "value": "2 -> 1 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "omar",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      241,
+      256
+     ],
+     "value": 118.1
+    },
+    {
+     "check": "face_feature_jump",
+     "status": "WARN",
+     "character": "omar",
+     "object": "eyes",
+     "action": "stand",
+     "frames": [
+      263,
+      263
+     ],
+     "value": "1 -> 2 eyes"
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "walk",
+     "frames": [
+      76,
+      76
+     ],
+     "value": 157.0
+    },
+    {
+     "check": "view_unsupported",
+     "status": "WARN",
+     "character": "sam",
+     "object": "rear_3q",
+     "action": "stand",
+     "frames": [
+      77,
+      265
+     ],
+     "value": 147.6
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": "back -> s"
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.045
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      81,
+      81
+     ],
+     "value": 0.045
+    },
+    {
+     "check": "sprite_pop",
+     "status": "WARN",
+     "character": "sam",
+     "object": "drawing",
+     "action": "stand",
+     "frames": [
+      227,
+      227
+     ],
+     "value": "s -> back"
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot-1",
+     "action": "stand",
+     "frames": [
+      227,
+      227
+     ],
+     "value": 0.044
+    },
+    {
+     "check": "turn_foot_drift",
+     "status": "WARN",
+     "character": "sam",
+     "object": "foot1",
+     "action": "stand",
+     "frames": [
+      227,
+      227
+     ],
+     "value": 0.045
+    }
+   ],
+   "coverage": {
+    "sam": {
+     "back -> back": 75,
+     "rear_3q -> back": 44,
+     "rear_3q -> s": 146
+    },
+    "omar": {
+     "side -> s": 76,
+     "rear_3q -> s": 105,
+     "front_3q -> q": 82,
+     "side -> q": 2
+    }
+   },
+   "elevation_deg": [
+    4.5,
+    23.0
+   ]
+  }
+ },
+ "invariance": {
+  "heading_max_deg": 0.0,
+  "root_max_m": 0.0,
+  "prop_max_m": 0.0,
+  "foot_max_m": 0.7034,
+  "where": {
+   "foot": [
+    "omar",
+    23,
+    "low_az270"
+   ]
+  }
+ },
+ "unsupported": {
+  "side -> q": [
+   "az000",
+   "az045",
+   "az180",
+   "az225",
+   "az270",
+   "az315",
+   "dolly_az300",
+   "high40_az270",
+   "low_az270",
+   "orbit",
+   "ots_sam"
+  ],
+  "rear_3q -> s": [
+   "az000",
+   "az090",
+   "az135",
+   "az180",
+   "az315",
+   "orbit",
+   "ots_sam"
+  ],
+  "rear_3q -> back": [
+   "az000",
+   "az045",
+   "az090",
+   "az135",
+   "az180",
+   "az225",
+   "orbit",
+   "ots_sam"
+  ],
+  "camera elevation [38.4, 41.0] deg": [
+   "high40_az270"
+  ]
+ },
+ "errors": {},
+ "wall_seconds": 291.7
+}

@@ -1,0 +1,84 @@
+[
+ {
+  "scope": "win:priya_turn_f225_227",
+  "status": "WARN",
+  "severity": "MAJOR",
+  "note": "f225 and f226 are nearly the same left-facing 3/4 drawing of Priya; f226->f227 jumps in one frame to a near-front drawing: hairline changes from a diagonal cut to a fringe, ponytail shrinks behind the head, torso widens and shifts, the near arm goes from a sharp L across the chest to a straight forearm, mouth/nose appear. Reads as a pop, not a rotation through in-betweens (only 3 frames given, so the steps before/after are unseen). Mug is held in all three frames (hand on the handle side, no float). Sam f225-227: stable, frowning face lit and readable, pointing arm a continuous curve; an orange-brown blob shows behind his right shoulder (f225, f227), unclear whether prop or shoulder. Faces not dark, no blown highlights. Composition: both characters in the upper half, lower ~45 % of the frame (y~1050-1920) is empty pavement with the lamp shadow. A-frame sign is edge-on, its text is unreadable. No background shimmer visible by eye between the three frames.",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/visual_story_cafe/studio/evidence/P4-45651d5342/review_input/373ffd3ea8c2_f_0225.png",
+    "sha256": "373ffd3ea8c2f280294439d86ebcd4d6ed06fb6b812c13467c5c8479c311d2f4",
+    "bytes": 3115915,
+    "source": "output/turn_fix/cafe_flicker/f_0225.png",
+    "kind": "review_input",
+    "build_id": "P4-45651d5342"
+   },
+   {
+    "path": "projects/visual_story_cafe/studio/evidence/P4-45651d5342/review_input/f397b8fc83ce_f_0226.png",
+    "sha256": "f397b8fc83ce7514c39278817e0054db61037dcc2757ac57714e4dd1331cc982",
+    "bytes": 3114807,
+    "source": "output/turn_fix/cafe_flicker/f_0226.png",
+    "kind": "review_input",
+    "build_id": "P4-45651d5342"
+   },
+   {
+    "path": "projects/visual_story_cafe/studio/evidence/P4-45651d5342/review_input/6b67a96de725_f_0227.png",
+    "sha256": "6b67a96de725913428abfead42ad253c99587301e21792852b3806fd6e0c8d1c",
+    "bytes": 3115262,
+    "source": "output/turn_fix/cafe_flicker/f_0227.png",
+    "kind": "review_input",
+    "build_id": "P4-45651d5342"
+   }
+  ],
+  "frames": [
+   225,
+   226,
+   227
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "Three consecutive stills only: turn smoothness outside f225-227 and motion NOT_TESTED; lip-sync NOT_TESTED; shimmer judged by eye only (no pixel diff).",
+  "build_id": "P4-45651d5342",
+  "at": "2026-11-29T21:43:59",
+  "review_id": "R-3d436b1811"
+ },
+ {
+  "scope": "win:device_safe_area",
+  "status": "WARN",
+  "severity": "MINOR",
+  "note": "AFTER f225-227 on all 4 phones: both face boxes are fully outside the shaded UI. Priya's mug hand, Sam's pointing arm and the A-frame are clear of the right rail and bottom band; the right rail only covers the cafe chair. 9:21 fill: Sam's face box touches the left frame edge and his hair is cropped there (9:20 fill is tight too). The composition reads as zoomed out rather than designed: characters are small (head ~1/12 of the frame height), they sit in the upper half, and the area between their feet and the bottom UI band is empty pavement with the lamp shadow. BEFORE (old build, other frames): f175/f190 legs and feet under the bottom band and the TOMORROW sign text partly under the right rail; f190 face box cut by the left edge on 9:20/9:21 fill; f260 OTS face boxes on the back of Sam's head, Priya's face under the right rail. So the new build is safer, but the two sets show different shots and cannot be compared one to one.",
+  "shot_ids": [],
+  "evidence": [
+   {
+    "path": "projects/visual_story_cafe/studio/evidence/P4-45651d5342/review_input/122106f0d8ff_device_preview.png",
+    "sha256": "122106f0d8ff14a8060c2b4e85eb9c0517979ce6e6b77a1415d3622fe9a3a425",
+    "bytes": 2006120,
+    "source": "output/safe_area/cafe_after/device_preview.png",
+    "kind": "review_input",
+    "build_id": "P4-45651d5342"
+   },
+   {
+    "path": "projects/visual_story_cafe/studio/evidence/P4-45651d5342/review_input/ceea4396b0b2_device_preview.png",
+    "sha256": "ceea4396b0b249151ca443faf0ce3317891bd237e44503a8de698686af269891",
+    "bytes": 3170758,
+    "source": "output/safe_area/cafe_before/device_preview.png",
+    "kind": "review_input",
+    "build_id": "P4-45651d5342"
+   }
+  ],
+  "frames": [
+   225,
+   226,
+   227
+  ],
+  "reviewer": "agent:qc-reviewer",
+  "independent": true,
+  "window": null,
+  "limitations": "One wide shot of the new build only (f225-227); close-ups and the sign insert of the new build not shown, so their safe-area placement NOT_TESTED. Captions not visible in the preview; caption placement not judged. UI zone geometry taken as drawn.",
+  "build_id": "P4-45651d5342",
+  "at": "2026-11-29T21:44:07",
+  "review_id": "R-25acf23083"
+ }
+]

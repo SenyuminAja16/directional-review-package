@@ -1,0 +1,147 @@
+{
+ "tool_id": "preflight.run",
+ "status": "OK",
+ "qc_status": "FAIL",
+ "project_id": "motion_check",
+ "shot_ids": [],
+ "build_id": "P4-8ac1299301",
+ "summary": "preflight.run: PENDING (6/11 conditions met)",
+ "metrics": {},
+ "findings": [
+  {
+   "check": "gate:policy:repair_limit",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "no out-of-band repair beyond the limit",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:policy:engine_integrity",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "development mode (authorized engine work)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:config_valid",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "production.yaml validates",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:build_current",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "scene build P4-8ac1299301 matches the current inputs",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:preflight_checks",
+   "status": "FAIL",
+   "severity": "MAJOR",
+   "message": "no v1.1 QC report for build P4-8ac1299301: run `python -m studio qc motion_check --levels 1,2`",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:critical_windows_reviewed",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "0 critical interaction window(s) reviewed with evidence",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:no_blockers",
+   "status": "PASS",
+   "severity": "INFO",
+   "message": "no unresolved BLOCKER",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:majors_resolved",
+   "status": "FAIL",
+   "severity": "MAJOR",
+   "message": "1 MAJOR not fixed or accepted: review:win:orbit_diagnostic_v2@win:orbit_diagnostic_v2 (repair, or policy.accept_finding with the user's words)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:evidence",
+   "status": "FAIL",
+   "severity": "MAJOR",
+   "message": "no archived contact sheet for P4-8ac1299301 (render.contact_sheet)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:solid_preview",
+   "status": "FAIL",
+   "severity": "MAJOR",
+   "message": "no solid-view motion preview for P4-8ac1299301 (render.solid_preview, then review the motion)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  },
+  {
+   "check": "gate:temporal_windows",
+   "status": "FAIL",
+   "severity": "MAJOR",
+   "message": "shots without a measured local temporal window: [1] (render.still >= 3 consecutive frames --pct 100, then qc.flicker --window a-b)",
+   "shot_ids": [],
+   "frames": [],
+   "artifacts": [],
+   "kind": "automatic",
+   "data": {}
+  }
+ ],
+ "artifacts": [
+  "projects/motion_check/studio/qc/P4-8ac1299301/preflight.json"
+ ],
+ "warnings": [],
+ "errors": [],
+ "suggested_repairs": [],
+ "resource_usage": {},
+ "data": {
+  "verdict": "PENDING",
+  "build_id": "P4-8ac1299301",
+  "critical_windows": [],
+  "state": "SCENE_READY",
+  "next": "no v1.1 QC report for build P4-8ac1299301: run `python -m studio qc motion_check --levels 1,2`"
+ }
+}

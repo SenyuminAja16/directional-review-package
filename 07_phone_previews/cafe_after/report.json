@@ -1,0 +1,1067 @@
+{
+ "project": "visual_story_cafe",
+ "platform": "youtube_shorts",
+ "protect_up_to": "9:20",
+ "views": [
+  "9:16 fit",
+  "9:18 fit",
+  "9:18 fill",
+  "9:19.5 fit",
+  "9:19.5 fill",
+  "9:20 fit",
+  "9:20 fill",
+  "9:21 fit (report only)",
+  "9:21 fill (report only)"
+ ],
+ "safe": {
+  "platform": "youtube_shorts",
+  "face_rect": [
+   0.1,
+   0.08,
+   0.764,
+   1.0
+  ],
+  "protect_up_to": "9:20",
+  "crop": [
+   0.1,
+   0.9
+  ],
+  "zones": [
+   [
+    "top_nav",
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.08
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.83,
+     0.4,
+     1.0,
+     0.87
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.06
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.86,
+     0.46,
+     1.0,
+     0.86
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0275
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.83,
+     0.3875,
+     1.0,
+     0.9163
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.005
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.86,
+     0.455,
+     1.0,
+     0.905
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0556,
+     0.0,
+     0.9444,
+     0.08
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.7933,
+     0.4,
+     0.9444,
+     0.87
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0556,
+     0.0,
+     0.9444,
+     0.06
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.82,
+     0.46,
+     0.9444,
+     0.86
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.83,
+     0.3781,
+     1.0,
+     0.9509
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.86,
+     0.4512,
+     1.0,
+     0.9388
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0897,
+     0.0,
+     0.9103,
+     0.08
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.7708,
+     0.4,
+     0.9103,
+     0.87
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.0897,
+     0.0,
+     0.9103,
+     0.06
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.7954,
+     0.46,
+     0.9103,
+     0.86
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.83,
+     0.375,
+     1.0,
+     0.9625
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.86,
+     0.45,
+     1.0,
+     0.95
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.1,
+     0.0,
+     0.9,
+     0.08
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.764,
+     0.4,
+     0.9,
+     0.87
+    ]
+   ],
+   [
+    "top_nav",
+    [
+     0.1,
+     0.0,
+     0.9,
+     0.06
+    ]
+   ],
+   [
+    "right_rail",
+    [
+     0.788,
+     0.46,
+     0.9,
+     0.86
+    ]
+   ]
+  ],
+  "subtitle": [
+   0.149,
+   0.7214,
+   0.67
+  ]
+ },
+ "subtitle_boxes": [
+  [
+   9,
+   13,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "The sign said:"
+  ],
+  [
+   14,
+   22,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "The sign said:"
+  ],
+  [
+   23,
+   42,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "The sign said:"
+  ],
+  [
+   43,
+   51,
+   [
+    0.1491,
+    0.4559,
+    0.7213,
+    0.6698
+   ],
+   "free coffee tomorrow."
+  ],
+  [
+   52,
+   60,
+   [
+    0.1491,
+    0.4559,
+    0.7213,
+    0.6698
+   ],
+   "free coffee tomorrow."
+  ],
+  [
+   61,
+   80,
+   [
+    0.1491,
+    0.4559,
+    0.7213,
+    0.6698
+   ],
+   "free coffee tomorrow."
+  ],
+  [
+   98,
+   104,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "So Sam came"
+  ],
+  [
+   105,
+   111,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "So Sam came"
+  ],
+  [
+   112,
+   118,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "So Sam came"
+  ],
+  [
+   119,
+   124,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "back the next"
+  ],
+  [
+   125,
+   127,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "back the next"
+  ],
+  [
+   128,
+   134,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "back the next"
+  ],
+  [
+   135,
+   148,
+   [
+    0.3149,
+    0.5985,
+    0.5555,
+    0.6698
+   ],
+   "day."
+  ],
+  [
+   165,
+   169,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "It still says"
+  ],
+  [
+   170,
+   175,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "It still says"
+  ],
+  [
+   176,
+   182,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "It still says"
+  ],
+  [
+   183,
+   201,
+   [
+    0.1645,
+    0.5985,
+    0.7059,
+    0.6698
+   ],
+   "tomorrow!"
+  ],
+  [
+   231,
+   239,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "Every day."
+  ],
+  [
+   240,
+   257,
+   [
+    0.1491,
+    0.5272,
+    0.7213,
+    0.6698
+   ],
+   "Every day."
+  ]
+ ],
+ "findings": [
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:18 fill",
+   "frames": [
+    [
+     81,
+     81
+    ]
+   ],
+   "value": 0.026,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "safe_exit",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:18 fill",
+   "frames": [
+    [
+     81,
+     81
+    ]
+   ],
+   "value": 1,
+   "root_cause": "subject moves out of the safe area during the shot (camera or subject motion)"
+  },
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:19.5 fill",
+   "frames": [
+    [
+     81,
+     81
+    ]
+   ],
+   "value": 0.042,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "safe_exit",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:19.5 fill",
+   "frames": [
+    [
+     81,
+     81
+    ]
+   ],
+   "value": 1,
+   "root_cause": "subject moves out of the safe area during the shot (camera or subject motion)"
+  },
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:20 fill",
+   "frames": [
+    [
+     81,
+     82
+    ]
+   ],
+   "value": 0.05,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "safe_exit",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:20 fill",
+   "frames": [
+    [
+     81,
+     81
+    ]
+   ],
+   "value": 1,
+   "root_cause": "subject moves out of the safe area during the shot (camera or subject motion)"
+  },
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fill",
+   "frames": [
+    [
+     206,
+     210
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fill",
+   "frames": [
+    [
+     205,
+     211
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fill",
+   "frames": [
+    [
+     205,
+     211
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:19.5 fill",
+   "frames": [
+    [
+     84,
+     89
+    ]
+   ],
+   "value": 0.06,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:20 fill",
+   "frames": [
+    [
+     83,
+     89
+    ]
+   ],
+   "value": 0.067,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "face",
+   "view": "9:21 fill",
+   "frames": [
+    [
+     81,
+     89
+    ],
+    [
+     166,
+     183
+    ],
+    [
+     220,
+     223
+    ],
+    [
+     225,
+     291
+    ]
+   ],
+   "value": 0.149,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "device_crop",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fill",
+   "frames": [
+    [
+     183,
+     202
+    ],
+    [
+     204,
+     211
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "outside the visible part of the video on this device / mode (centre-crop fill cuts the sides; fit letterboxes)"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "priya",
+   "part": "hand (hold)",
+   "view": "9:20 fill default:right_rail",
+   "frames": [
+    [
+     260,
+     264
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "priya",
+   "part": "hand (hold)",
+   "view": "9:20 fill expanded_description:right_rail",
+   "frames": [
+    [
+     260,
+     264
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:16 fit default:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:16 fit expanded_description:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fill compact:right_rail",
+   "frames": [
+    [
+     192,
+     193
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fill default:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fill expanded_description:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fit default:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:18 fit expanded_description:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fill compact:right_rail",
+   "frames": [
+    [
+     191,
+     193
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fill default:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fill expanded_description:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fit default:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:19.5 fit expanded_description:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fill compact:right_rail",
+   "frames": [
+    [
+     191,
+     193
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fill default:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fill expanded_description:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fit default:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "FAIL",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:20 fit expanded_description:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "priya",
+   "part": "hand (hold)",
+   "view": "9:21 fill default:right_rail",
+   "frames": [
+    [
+     244,
+     266
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "priya",
+   "part": "hand (hold)",
+   "view": "9:21 fill expanded_description:right_rail",
+   "frames": [
+    [
+     244,
+     266
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fill compact:right_rail",
+   "frames": [
+    [
+     191,
+     193
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fill default:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fill expanded_description:right_rail",
+   "frames": [
+    [
+     191,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fit default:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  },
+  {
+   "check": "overlay_occlusion",
+   "status": "WARN",
+   "subject": "sam",
+   "part": "hand (point)",
+   "view": "9:21 fit expanded_description:right_rail",
+   "frames": [
+    [
+     192,
+     223
+    ]
+   ],
+   "value": 1.0,
+   "root_cause": "under a platform overlay (UI) on this device / mode"
+  }
+ ]
+}
